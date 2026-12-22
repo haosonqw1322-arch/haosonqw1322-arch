@@ -6,8 +6,11 @@ home-lab/server operations.
 
 正在学习和参与开源项目，欢迎交流 AI 工具、自托管与自动化。
 
-## Current project
+## Current projects
 
+- [node-harvest](https://github.com/haosonqw1322-arch/node-harvest)
+  — a self-hosted proxy-node discovery, sing-box validation, source-scoring,
+  and subscription-serving pipeline.
 - [llm-endpoint-check](https://github.com/haosonqw1322-arch/llm-endpoint-check)
   — a dependency-free CLI for checking OpenAI-compatible LLM endpoints.
 
